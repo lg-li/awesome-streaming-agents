@@ -246,6 +246,7 @@ Key benchmarks for evaluating streaming agent capabilities:
 | **Real-Time Reasoning Gym** | Dynamic environment agent reasoning under temporal constraints | [AgileThinker](https://arxiv.org/abs/2511.04898) (2025) |
 | **DOM (Dynamic Object Manipulation)** | Dynamic object manipulation (200K synthetic + 2K real, multi-embodiment) | [DynamicVLA](https://arxiv.org/abs/2601.22153) (2026) |
 | **SocioDrive-Bench** | Causal driving sociology for interactive autonomous driving simulation | [CausalDrive](https://arxiv.org/abs/2606.15341) (2026) |
+| **IVG-Bench** | Multi-turn closed-loop evaluation of visual assistants with simulated human users in cooking, household, and mobile-UI worlds; in-time task success, user-mistake detection, interaction quality | [Interactive Visual Gym](https://arxiv.org/abs/2611.08286) (ICLR 2027) |
 
 ---
 
