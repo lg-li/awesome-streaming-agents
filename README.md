@@ -235,6 +235,8 @@ Key benchmarks for evaluating streaming agent capabilities:
 
 | Benchmark | Focus | Source |
 |:---|:---|:---|
+| [**TickCUA Boards**](https://huggingface.co/datasets/sungguk/TickCUA-Boards) | Select the right report within 600 ms after a job list is sorted, in both orders of a pair of alerts | [TickCUA](https://arxiv.org/abs/2612.44286) (2026) |
+| [**AICC Bench**](https://huggingface.co/datasets/sungguk/aicc-bench) | Decide when to search during a full-duplex call and deliver a correct spoken answer by the deadline | [AICC Bench](https://arxiv.org/abs/2612.30293) (2026) |
 | **Inf-Streams-Eval** | 2h+ video, dense per-second frame-text alignment | [StreamingVLM](https://arxiv.org/abs/2510.09608) (ICLR 2026) |
 | **ProReady-QA** | 30–60min video, evidence-window proactive QA (5000 QA, 5 task types) | [StreamReady](https://arxiv.org/abs/2603.08620) (CVPR 2026) |
 | **StreamingBench** | Online streaming video QA with continuity / forward splits | [StreamingBench](https://github.com/thunlp-mt/streamingbench) |
